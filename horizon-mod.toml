@@ -1,0 +1,17 @@
+id = "continuity"
+name = "Continuity"
+version = "3.0.1+horizon.2"
+description = "OptiFine connected textures, emissive textures and custom block layers for resource packs, ported from Continuity. Bundles Continuity's Default Connected Textures and Glass Pane Culling Fix resource packs; Horizon's renderer natively reads OptiFine optifine/ctm and emissive properties from active resource packs."
+authors = ["PepperCode1 (original); Horizon port"]
+license = "LGPL-3.0-only"
+credits = "Port of PepperCode1/Continuity (https://github.com/PepperCode1/Continuity) to the Horizon mod API."
+homepage = "https://modrinth.com/mod/continuity"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+wasm_memory_mib = 64
+wasm_call_budget_ms = 5000
+
+[wasm]
+sha512 = "94de91ab1869d77ee5a71f5b9bdee5e905772be6afb1663fa71aaf0f1361c6c060966bad1a9d93f49a433c1dd5239de83525204e1289ed6ede1685568782a62a"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
